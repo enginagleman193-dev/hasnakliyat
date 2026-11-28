@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+Disallow: /wpanel/
+Disallow: /plugins/
+Disallow: /src/
+Allow: /tema/site/assets/
+Disallow: /tema/
+Disallow: /*?*=
+Disallow: /*?par=
+
+Sitemap: https://www.martasnakliyat.com/sitemap.xml
