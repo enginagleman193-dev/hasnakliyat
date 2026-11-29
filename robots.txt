@@ -9,4 +9,4 @@ Disallow: /tema/
 Disallow: /*?*=
 Disallow: /*?par=
 
-Sitemap: https://www.martasnakliyat.com/sitemap.xml
+Sitemap: https://www.mersinhasnakliyat.com/sitemap.xml
